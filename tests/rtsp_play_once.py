@@ -4,8 +4,8 @@ import socket
 import sys
 import time
 
-H = "100.106.7.42"
-U = "rtsp://100.106.7.42:8554/"
+H = "127.0.0.1"
+U = "rtsp://127.0.0.1:8554/"
 
 rtp = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
 rtp.bind(("0.0.0.0", 50000))
