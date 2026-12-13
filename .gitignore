@@ -1,0 +1,10 @@
+# 빌드 결과물
+*.o
+*.d
+rtsp_server
+tests/test_message
+tests/test_rtcp
+
+# 백업과 임시 파일
+*.bak
+*.swp
